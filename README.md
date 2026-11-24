@@ -22,4 +22,4 @@ npm run build:website
 
 Copy `dist/pages-editor/*` into `editor/` and `dist/tora-showcase/{tiny-harvest,traffic-tycoon,mini-golf,assets/*}` into the root of this repository, then push `main`.
 
-Brand: **Tora Playables**. Contact: **mohamed.osama189110@gmail.com**.
+Brand: **Tora Playables**. Contact: **mohamed@tora.work.gd**.

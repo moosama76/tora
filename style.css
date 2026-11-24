@@ -163,6 +163,10 @@ code {
 .pill-mint { background: var(--mint-bg); color: var(--mint-ink); }
 .pill-sun { background: var(--sun); color: var(--ink); }
 .pill-cream { background: var(--cream); color: var(--ink); }
+.pill-link { box-shadow: 2px 2px 0 var(--border); transition: transform 0.12s ease, background-color 0.12s ease; }
+.pill-link:hover { background: var(--sun-hover); transform: translate(-1px, -1px); }
+.inline-email { color: var(--cobalt-dark); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.inline-email:hover { color: var(--coral-hover); }
 
 /* Cards */
 .card {
