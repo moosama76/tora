@@ -11,7 +11,7 @@
       "tagline": "Swipe neighboring crops to harvest and restore a miniature farm.",
       "defaultOrientation": "portrait",
       "previewBackground": "#8bbc72",
-      "revisionId": "rev-b2177b20-9d9e-47f5-bc43-d8b71a4a7da2",
+      "revisionId": "rev-eef1239b-b00c-422a-bad7-bd63a0af5688",
       "installed": true,
       "seedFile": "seeds/tiny-harvest.json"
     },
@@ -22,7 +22,7 @@
       "tagline": "Tap glowing gaps to build the road and guide the car from Depot to Market.",
       "defaultOrientation": "portrait",
       "previewBackground": "#c8eaf2",
-      "revisionId": "rev-ebda49f3-c1e9-4d36-b9fb-a802e788f4f5",
+      "revisionId": "rev-059f65e6-05f3-4f99-8706-e489e8e3c92a",
       "installed": true,
       "seedFile": "seeds/traffic-tycoon.json"
     },
@@ -33,7 +33,7 @@
       "tagline": "Drag to aim in 3D, bank off cedar rails, time the moving gate, and launch the ramp.",
       "defaultOrientation": "portrait",
       "previewBackground": "#b8e2ed",
-      "revisionId": "rev-93a4c5aa-60e2-4c22-8379-2e41aede13b3",
+      "revisionId": "rev-c5579946-3be1-486b-9af1-2093d19d0bc9",
       "installed": true,
       "seedFile": "seeds/mini-golf.json"
     }
