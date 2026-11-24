@@ -51,3 +51,9 @@ html{overflow-x:clip}.hero{overflow:visible}.hero-art{right:-3%}.about{overflow:
 @media(max-width:760px){.hero-copy:before{inset:-33px -15px -35px -90px;border-radius:15% 31% 37% 20% / 22% 24% 36% 26%;transform:rotate(-2deg)}.about-art:before{inset:8% 8% 8% -20%}}
 
 .project-rift{width:82%;margin:110px 0 0 auto;position:relative}.project-rift .project-image{aspect-ratio:2.05;background:#0a2023;transform:rotate(1.3deg)}.project-rift .project-image img{object-fit:contain;object-position:center}.project-rift:before{content:'a little magic goes a long way ↘';position:absolute;left:-150px;top:30%;width:130px;font:italic 21px Georgia,serif;color:#ffc3b2;transform:rotate(-8deg)}@media(max-width:760px){.project-rift{width:100%;margin:100px 0 0}.project-rift:before{left:8px;top:-48px;width:auto;font-size:17px}.project-rift .project-image{aspect-ratio:1.8}.project-rift .project-heading{flex-wrap:wrap;gap:7px}}
+
+.project-harvest{width:76%;margin:105px 0 0 6%;position:relative}
+.project-harvest .project-image{background:#73b068;transform:rotate(-1.5deg);aspect-ratio:1.6}
+.project-harvest .project-image img{object-fit:cover;object-position:center}
+.project-harvest:before{content:'your turn to play ↗';position:absolute;right:-130px;top:40%;font:italic 22px Georgia,serif;color:#ffc3b2;transform:rotate(7deg);width:110px}
+@media(max-width:760px){.project-harvest{width:96%;margin:100px 0 0}.project-harvest:before{right:5%;top:-49px;width:auto;font-size:17px;transform:rotate(-3deg)}.project-harvest .project-image{aspect-ratio:1.6}.project-harvest .project-heading{flex-wrap:wrap;gap:7px}.project-harvest .project-heading>span{font-size:8px}}

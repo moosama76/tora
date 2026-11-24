@@ -1,0 +1,41 @@
+{
+  "defaultProject": "tiny-harvest",
+  "aliases": {
+    "tiny-harvest-win-cta": "tiny-harvest"
+  },
+  "demos": [
+    {
+      "id": "tiny-harvest",
+      "name": "Tiny Harvest",
+      "genre": "Match-3 farm",
+      "tagline": "Swipe neighboring crops to harvest and restore a miniature farm.",
+      "defaultOrientation": "portrait",
+      "previewBackground": "#8bbc72",
+      "revisionId": "rev-b2177b20-9d9e-47f5-bc43-d8b71a4a7da2",
+      "installed": true,
+      "seedFile": "seeds/tiny-harvest.json"
+    },
+    {
+      "id": "traffic-tycoon",
+      "name": "Traffic Tycoon",
+      "genre": "Road builder",
+      "tagline": "Tap glowing gaps to build the road and guide the car from Depot to Market.",
+      "defaultOrientation": "portrait",
+      "previewBackground": "#c8eaf2",
+      "revisionId": "rev-ebda49f3-c1e9-4d36-b9fb-a802e788f4f5",
+      "installed": true,
+      "seedFile": "seeds/traffic-tycoon.json"
+    },
+    {
+      "id": "mini-golf",
+      "name": "Mini Golf",
+      "genre": "3D WebGL2 golf",
+      "tagline": "Drag to aim in 3D, bank off cedar rails, time the moving gate, and launch the ramp.",
+      "defaultOrientation": "portrait",
+      "previewBackground": "#b8e2ed",
+      "revisionId": "rev-93a4c5aa-60e2-4c22-8379-2e41aede13b3",
+      "installed": true,
+      "seedFile": "seeds/mini-golf.json"
+    }
+  ]
+}
