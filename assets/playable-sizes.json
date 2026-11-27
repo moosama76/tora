@@ -1,18 +1,66 @@
 {
   "unit": "Decimal units: KB = 1,000 bytes; MB = 1,000,000 bytes",
   "measurement": "Complete standalone Tora-authored Unity Ads playable HTML including all embedded CC0 art, 3D meshes, and compressed MP3 audio; browser companion separate.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/moosama76/tora-engine",
+  "funding": "https://github.com/sponsors/moosama76",
+  "networks": [
+    {
+      "id": "unity-ads-ua-playable",
+      "packaging": "single-html",
+      "maxBytes": 5000000,
+      "comparator": "<"
+    },
+    {
+      "id": "applovin-growth-playable",
+      "packaging": "single-html",
+      "maxBytes": 5000000,
+      "comparator": "<="
+    },
+    {
+      "id": "meta-audience-playable",
+      "packaging": "single-html",
+      "maxBytes": 2000000,
+      "comparator": "<="
+    },
+    {
+      "id": "google-ads-app-playable",
+      "packaging": "zip",
+      "maxBytes": 5000000,
+      "comparator": "<="
+    },
+    {
+      "id": "ironsource-levelplay-playable",
+      "packaging": "single-html",
+      "maxBytes": 5000000,
+      "comparator": "<="
+    },
+    {
+      "id": "mintegral-appgrowth-zip",
+      "packaging": "zip",
+      "maxBytes": 5000000,
+      "comparator": "<="
+    },
+    {
+      "id": "tiktok-ads-playable",
+      "packaging": "zip",
+      "maxBytes": 5000000,
+      "comparator": "<="
+    }
+  ],
+  "verification": "Static and mock-host engineering checks only; official network and physical-device acceptance not yet verified.",
   "artifacts": {
     "tiny-harvest": {
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 401373,
-      "sha256": "751ac90ef4e5e10507cc0bf32396211e66dd7dd14c528d84f1fd9f00194a54f3",
-      "sizeLabel": "401.4 KB",
+      "htmlBytes": 462503,
+      "sha256": "c4c45604c0c0888a01b5bd256debe1c2f390e9c182df80a81b70c55d153b1f8e",
+      "sizeLabel": "462.5 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 546353,
-        "sha256": "b68f3c4bb9e9cc2b78e0aa236298968b7ecf0b17712526eda6125f5fb539ff44"
+        "htmlBytes": 627875,
+        "sha256": "3e9e0bb1ab6e9fe896a868fcb98a696d18465f14aa160c82a8a4ab4b74a540b4"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -27,42 +75,42 @@
       "id": "traffic-tycoon",
       "title": "Traffic Tycoon",
       "path": "traffic-tycoon/index.html",
-      "htmlBytes": 424176,
-      "sha256": "483fe60afad76909696f511d412ef9a96100ddf79b10e8750a315accbcd2a478",
-      "sizeLabel": "424.2 KB",
+      "htmlBytes": 479074,
+      "sha256": "3249589b576b03fc44d6b5da53817693dc0f98df51ade74b65d7ab2803d1550c",
+      "sizeLabel": "479.1 KB",
       "browserCompanion": {
         "path": "traffic-tycoon/play.html",
-        "htmlBytes": 576767,
-        "sha256": "44068afc3edc87894c485a880f59fb4cd992f1c2e28c532fa6e6d2f98f904198"
+        "htmlBytes": 649981,
+        "sha256": "207af931513aca33c04767a17b352653792554656ff24f5035dcc74fd44eac36"
       },
       "editorUrl": "editor/?project=traffic-tycoon",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/traffic-tycoon.png",
-        "bytes": 172778,
-        "sha256": "fbb2179bb009e5794d5c716cc84d8f431f5006466df6b6d61611501c8fea200c"
+        "bytes": 172698,
+        "sha256": "f599d5b2571827a5ca66dc5836a32c32abd629b148c885f8aa120b1ff6a433c1"
       }
     },
     "mini-golf": {
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1041527,
-      "sha256": "eb5bbbba2a0af82a3b831973a8216ff63c827311dd073f4896fb40e250e09705",
-      "sizeLabel": "1.04 MB",
+      "htmlBytes": 1115979,
+      "sha256": "293f68266717d668d7f952f9a986ff0ac5557068e13094439dea5ab179e140a8",
+      "sizeLabel": "1.12 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1399878,
-        "sha256": "b8049410645df6cd5fdda5245369d2cdd468171e56b5b0e3861bd436fe39279c"
+        "htmlBytes": 1499160,
+        "sha256": "e6cfbb1a393b2b550ccdb197fddc0ba90de733ac67050ee50f145aa3b953ab5a"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 226175,
-        "sha256": "90d4d1b997668e7cc378e2ff83553830f50135fab4cb06bee6ff955214570f4b"
+        "bytes": 226387,
+        "sha256": "0fee83de1c732d4d012d2d44bfe250a69b4182a78b8315cf9060d25454a2b463"
       }
     }
   }
