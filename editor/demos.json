@@ -1,7 +1,9 @@
 {
   "defaultProject": "tiny-harvest",
   "aliases": {
-    "tiny-harvest-win-cta": "tiny-harvest"
+    "tiny-harvest-win-cta": "tiny-harvest",
+    "cyber-arena": "sky-blaster",
+    "fps-arena": "sky-blaster"
   },
   "demos": [
     {
@@ -11,7 +13,7 @@
       "tagline": "Swipe neighboring crops to harvest and restore a miniature farm.",
       "defaultOrientation": "portrait",
       "previewBackground": "#8bbc72",
-      "revisionId": "rev-cf5919cf-b555-464b-8cd9-4a5cf48f2ddd",
+      "revisionId": "rev-faaf1f8f-4e1c-4103-ab05-99f2d0551ac8",
       "installed": true,
       "seedFile": "seeds/tiny-harvest.json"
     },
@@ -22,7 +24,7 @@
       "tagline": "Tap glowing gaps to build the road and guide the car from Depot to Market.",
       "defaultOrientation": "portrait",
       "previewBackground": "#c8eaf2",
-      "revisionId": "rev-76fd8889-09af-46e9-91bf-308dac604e02",
+      "revisionId": "rev-1e4b8997-9556-455b-b473-a7d080f67c46",
       "installed": true,
       "seedFile": "seeds/traffic-tycoon.json"
     },
@@ -33,9 +35,20 @@
       "tagline": "Drag to aim in 3D, bank off cedar rails, time the moving gate, and launch the ramp.",
       "defaultOrientation": "portrait",
       "previewBackground": "#b8e2ed",
-      "revisionId": "rev-cab232c5-0303-4075-a5ec-d15df902da04",
+      "revisionId": "rev-f03fd4a7-522b-4c51-8b75-a80039bcf284",
       "installed": true,
       "seedFile": "seeds/mini-golf.json"
+    },
+    {
+      "id": "sky-blaster",
+      "name": "Sky Blaster 3D",
+      "genre": "3D WebGL2 FPS",
+      "tagline": "Aim, lock on, and clear flying security bots across twilight floating sky islands.",
+      "defaultOrientation": "portrait",
+      "previewBackground": "#241c4a",
+      "revisionId": "rev-a4d6c953-9c5f-45f8-b862-ffdb29634223",
+      "installed": true,
+      "seedFile": "seeds/sky-blaster.json"
     }
   ]
 }

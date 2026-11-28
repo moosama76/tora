@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 462503,
-      "sha256": "c4c45604c0c0888a01b5bd256debe1c2f390e9c182df80a81b70c55d153b1f8e",
-      "sizeLabel": "462.5 KB",
+      "htmlBytes": 462725,
+      "sha256": "05e4bc1715ed03ce430a536d9d964df603246509965a5d064e7e86481015a6ab",
+      "sizeLabel": "462.7 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 627875,
-        "sha256": "3e9e0bb1ab6e9fe896a868fcb98a696d18465f14aa160c82a8a4ab4b74a540b4"
+        "htmlBytes": 628171,
+        "sha256": "dc671b1d008eeeed14c0a10561229724d2d63ceebecffead0084a54616be5010"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -75,42 +75,63 @@
       "id": "traffic-tycoon",
       "title": "Traffic Tycoon",
       "path": "traffic-tycoon/index.html",
-      "htmlBytes": 479074,
-      "sha256": "3249589b576b03fc44d6b5da53817693dc0f98df51ade74b65d7ab2803d1550c",
-      "sizeLabel": "479.1 KB",
+      "htmlBytes": 479296,
+      "sha256": "0e10174325e2ab32ef59eb87ea54b5d9744a232d8a65585a8871be80be05837a",
+      "sizeLabel": "479.3 KB",
       "browserCompanion": {
         "path": "traffic-tycoon/play.html",
-        "htmlBytes": 649981,
-        "sha256": "207af931513aca33c04767a17b352653792554656ff24f5035dcc74fd44eac36"
+        "htmlBytes": 650277,
+        "sha256": "3b95e570b09b6a99fa26a4aff3c6a089559227c08dd1008c1b826f5ed4b88231"
       },
       "editorUrl": "editor/?project=traffic-tycoon",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/traffic-tycoon.png",
-        "bytes": 172698,
-        "sha256": "f599d5b2571827a5ca66dc5836a32c32abd629b148c885f8aa120b1ff6a433c1"
+        "bytes": 172657,
+        "sha256": "8595e39d018904dfe3c553a6f7a8e2dd29002e67fd730517a643ad31777bc535"
       }
     },
     "mini-golf": {
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1115979,
-      "sha256": "293f68266717d668d7f952f9a986ff0ac5557068e13094439dea5ab179e140a8",
-      "sizeLabel": "1.12 MB",
+      "htmlBytes": 1171384,
+      "sha256": "c0e160eede321e3703eaa725a3ee7232e439bbd9eff946343298e7d90e88084c",
+      "sizeLabel": "1.17 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1499160,
-        "sha256": "e6cfbb1a393b2b550ccdb197fddc0ba90de733ac67050ee50f145aa3b953ab5a"
+        "htmlBytes": 1573036,
+        "sha256": "cccbb0c8db8b07c3b458e2336d62dbb6c76ba80af9fd102795ef220ab51f45c4"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 226387,
-        "sha256": "0fee83de1c732d4d012d2d44bfe250a69b4182a78b8315cf9060d25454a2b463"
+        "bytes": 231214,
+        "sha256": "7218cc4124d3eb90bb6d8a4bdf6aae742d3d04cf02a29045c504c3c479df794e"
+      }
+    },
+    "sky-blaster": {
+      "id": "sky-blaster",
+      "title": "Sky Blaster 3D",
+      "path": "sky-blaster/index.html",
+      "htmlBytes": 1279740,
+      "sha256": "1f5e74debc6f7a652158f7f9d5d264a567581dbcdaa26ec30d3bb24188755cf3",
+      "sizeLabel": "1.28 MB",
+      "browserCompanion": {
+        "path": "sky-blaster/play.html",
+        "htmlBytes": 1717530,
+        "sha256": "0bb1d1453cb6573c8c498b9e87c8448e33a9d99e158b19c61e187d3a08ec6827"
+      },
+      "editorUrl": "editor/?project=sky-blaster",
+      "defaultOrientation": "portrait",
+      "defaultScreenSize": "large",
+      "thumbnail": {
+        "path": "assets/sky-blaster.png",
+        "bytes": 156423,
+        "sha256": "030b1b259b3d3e9205c2b7cd9a16ebffcd6d90018713cc2bda6b4d544c419c21"
       }
     }
   }

@@ -4,3 +4,5 @@
 
 /traffic-tycoon/*.html -text -whitespace
 /mini-golf/*.html -text -whitespace
+
+/sky-blaster/*.html -text -whitespace

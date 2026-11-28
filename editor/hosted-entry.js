@@ -1,6 +1,6 @@
 /* global document,location,URL,URLSearchParams,fetch,localStorage,crypto */
 const base = new URL('./', import.meta.url);
-const manifest = await fetch(new URL('demos.json?v=rev-cf59-rev-76fd-rev-cab2', base), {cache: 'no-store'}).then(r => {
+const manifest = await fetch(new URL('demos.json?v=rev-faaf-rev-1e4b-rev-f03f-rev-a4d6', base), {cache: 'no-store'}).then(r => {
   if (!r.ok) throw Error('Could not load Tora demo catalog.');
   return r.json();
 });
@@ -109,7 +109,7 @@ if (query.get('project') !== seed.id) {
   globalThis.history.replaceState(null, '', '?' + query);
 }
 
-const {openReview} = await import('./review-editor.js?v=rev-cf59-rev-76fd-rev-cab2');
+const {openReview} = await import('./review-editor.js?v=rev-faaf-rev-1e4b-rev-f03f-rev-a4d6');
 await openReview(seed.id, currentMetadata());
 
 const newLink = document.getElementById('review-new-link');
