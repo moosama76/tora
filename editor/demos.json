@@ -13,7 +13,7 @@
       "tagline": "Swipe neighboring crops to harvest and restore a miniature farm.",
       "defaultOrientation": "portrait",
       "previewBackground": "#8bbc72",
-      "revisionId": "rev-e0f36030-b607-4601-bd81-81a9d9e59ac0",
+      "revisionId": "initial",
       "installed": true,
       "seedFile": "seeds/tiny-harvest.json"
     },
@@ -24,7 +24,7 @@
       "tagline": "Tap glowing gaps to build the road and guide the car from Depot to Market.",
       "defaultOrientation": "portrait",
       "previewBackground": "#c8eaf2",
-      "revisionId": "rev-c76394cb-ec59-45f9-b78e-8e5cce7a136d",
+      "revisionId": "initial",
       "installed": true,
       "seedFile": "seeds/traffic-tycoon.json"
     },
@@ -35,7 +35,7 @@
       "tagline": "Drag to aim in 3D, bank off cedar rails, time the moving gate, and launch the ramp.",
       "defaultOrientation": "portrait",
       "previewBackground": "#b8e2ed",
-      "revisionId": "rev-6de36d43-870b-4ace-8877-9b678505d28b",
+      "revisionId": "initial",
       "installed": true,
       "seedFile": "seeds/mini-golf.json"
     },
@@ -46,7 +46,7 @@
       "tagline": "Aim, lock on, and clear flying security bots across twilight floating sky islands.",
       "defaultOrientation": "portrait",
       "previewBackground": "#241c4a",
-      "revisionId": "rev-8bd37438-bb53-4de8-9cb0-04b5a231a207",
+      "revisionId": "initial",
       "installed": true,
       "seedFile": "seeds/sky-blaster.json"
     }

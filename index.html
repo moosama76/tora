@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0068E6">
-  <meta name="description" content="Tora is an open-source local MCP-first framework for building editable, responsive 2D and 3D HTML5 playable ads with automatic asset optimization and seven free ad-network exporters using Claude Code, Cursor, Codex, Gemini CLI, or BYOK APIs.">
+  <meta name="description" content="Tora is an open-source local MCP-first framework for building editable, responsive 2D and 3D HTML5 playable ads with automatic asset optimization and seven free ad-network exporters using Claude, Codex, Gemini CLI, or another external MCP client.">
   <title>Tora — Local MCP-First Playable Ad Framework</title>
   <link rel="icon" href="assets/mark.svg?v=v2" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=v3">
-  <script type="module" src="script.js?v=v4"></script>
+  <script type="module" src="script.js?v=v5"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -34,9 +34,9 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <span class="kicker-pill">Open Source · Local MCP-First · $0 Extra API Cost</span>
-        <h1 id="hero-title">Build editable 2D &amp; 3D <em>playable ads</em> from your AI coding agent.</h1>
+        <h1 id="hero-title">Build, localize, and ship 2D &amp; 3D <em>playable ads</em> — visually or with AI.</h1>
         <p class="hero-sub">
-          Set up Tora locally with a single <code>npx</code> command, connect <strong>Claude Code, Cursor, OpenAI Codex, or Gemini CLI</strong> via MCP — or optionally plug in your own API key (Gemini, OpenAI, Claude, OpenRouter, DeepSeek, Kimi, Qwen, GLM) — and ship auto-optimized playables across <strong>7 free ad networks</strong> built strictly with real assets.
+          Try the <strong>interactive Live Sandbox</strong> right in your browser with zero install, open the local <strong>Visual Studio</strong> to start from templates, edit copy/colors/audio, and build localized variants without code — or connect your preferred external AI client through MCP and ship across <strong>7 free ad networks</strong> using real assets only.
         </p>
         <div class="hero-actions">
           <a class="btn btn-coral btn-lg" href="editor/">Launch Live Editor →</a>
@@ -44,7 +44,7 @@
         </div>
         <div class="trust-row" aria-label="Key capabilities">
           <span class="pill-mint">✓ 2D + 3D Native Engine</span>
-          <span class="pill-mint">✓ Auto Asset Optimization (8 MiB → ≤ 700 KB)</span>
+          <span class="pill-mint">✓ 2D/Audio 8 MB + 3D 32 MiB → ≤ 700 KB</span>
           <span class="pill-mint">✓ 4-Viewport + Motion QA</span>
           <span class="pill-mint">✓ 7 Free Ad-Network Exporters</span>
         </div>
@@ -71,24 +71,23 @@
 
         <div class="code-box">
           <div class="code-box-head">
-            <span>2. Create a folder &amp; connect your client</span>
+            <span>2. Launch Visual Studio or connect your AI app</span>
             <button type="button" class="copy-btn" id="mcp-copy-btn">Copy</button>
           </div>
           <div class="tab-row" role="tablist" aria-label="Client setup" data-tab-group="client">
-            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="claude">Claude Code</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="cursor">Cursor</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="codex">Codex</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="studio">Visual Studio</button>
             <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="gemini">Gemini</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="studio">Studio</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="codex">Codex</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="claude">Claude</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="claude-desktop">Claude Desktop</button>
           </div>
           <pre><code id="mcp-snippet">mkdir my-playable
 cd my-playable
-npx @tora-editor/tora init --client claude-code
-npx @tora-editor/tora doctor</code></pre>
+npx @tora-editor/tora editor</code></pre>
         </div>
 
         <p class="card-note">
-          Restart your AI client after <code>init</code>. Run <code>npx @tora-editor/tora editor</code> anytime for the visual studio on <code>:8001</code> — your art, audio, and API keys stay 100% on your machine.
+          <strong>Visual Studio</strong> opens automatically in your browser — start from 1-click templates, import <code>.tora.json</code> playables, tweak copy/colors/variants visually, and export without embedded AI credentials. For custom AI authoring, attach your external MCP client above.
         </p>
       </aside>
     </section>
@@ -108,7 +107,7 @@ npx @tora-editor/tora doctor</code></pre>
         <article class="card demo-card">
           <a class="demo-thumb" href="tiny-harvest/play.html" aria-label="Play Tiny Harvest">
             <img src="assets/tiny-harvest.png" alt="Tiny Harvest cozy match-3 playable ad" width="1200" height="750">
-            <span class="size-badge" title="464,122 bytes complete standalone Unity HTML">464.1 KB</span>
+            <span class="size-badge" title="465,785 bytes complete standalone Unity HTML">465.8 KB</span>
           </a>
           <div class="demo-body">
             <div class="demo-meta">
@@ -126,7 +125,7 @@ npx @tora-editor/tora doctor</code></pre>
         <article class="card demo-card">
           <a class="demo-thumb" href="sky-blaster/play.html" aria-label="Play Sky Blaster 3D">
             <img src="assets/sky-blaster.png" alt="Sky Blaster 3D WebGL2 first-person shooter playable ad" width="1200" height="750">
-            <span class="size-badge" title="1,275,067 bytes complete standalone Unity HTML">1.28 MB</span>
+            <span class="size-badge" title="1,280,135 bytes complete standalone Unity HTML">1.28 MB</span>
           </a>
           <div class="demo-body">
             <div class="demo-meta">
@@ -144,7 +143,7 @@ npx @tora-editor/tora doctor</code></pre>
         <article class="card demo-card">
           <a class="demo-thumb" href="mini-golf/play.html" aria-label="Play Mini Golf 3D">
             <img src="assets/mini-golf.png" alt="Mini Golf 3D WebGL2 playable ad" width="1200" height="750">
-            <span class="size-badge" title="1,173,304 bytes complete standalone Unity HTML">1.17 MB</span>
+            <span class="size-badge" title="1,178,448 bytes complete standalone Unity HTML">1.18 MB</span>
           </a>
           <div class="demo-body">
             <div class="demo-meta">
@@ -162,7 +161,7 @@ npx @tora-editor/tora doctor</code></pre>
         <article class="card demo-card">
           <a class="demo-thumb" href="traffic-tycoon/play.html" aria-label="Play Traffic Tycoon">
             <img src="assets/traffic-tycoon.png" alt="Traffic Tycoon isometric 2D playable ad" width="1200" height="750">
-            <span class="size-badge" title="480,693 bytes complete standalone Unity HTML">480.7 KB</span>
+            <span class="size-badge" title="482,340 bytes complete standalone Unity HTML">482.3 KB</span>
           </a>
           <div class="demo-body">
             <div class="demo-meta">
@@ -193,8 +192,8 @@ npx @tora-editor/tora doctor</code></pre>
       <div class="feature-grid">
         <article class="card feature-card">
           <span class="step-badge">01</span>
-          <h3>MCP-First ($0 API Cost) + Universal BYOK</h3>
-          <p>Drive Tora from <strong>Claude Code, Cursor, Codex, or Gemini CLI</strong> using your existing coding subscription — or connect Gemini, OpenAI, Claude, <strong>OpenRouter, DeepSeek, Kimi, Qwen, GLM</strong>, or local Ollama/vLLM inside the visual Studio UI.</p>
+          <h3>MCP-First External AI Authoring</h3>
+          <p>Drive Tora from <strong>Claude, Codex, Gemini CLI, or another MCP-compatible client</strong>. Your client owns reasoning, model selection, credentials, and agent execution; Tora owns deterministic projects, assets, review candidates, QA, and exports.</p>
         </article>
         <article class="card feature-card">
           <span class="step-badge">02</span>
@@ -204,7 +203,7 @@ npx @tora-editor/tora doctor</code></pre>
         <article class="card feature-card">
           <span class="step-badge">03</span>
           <h3>Automatic Asset Optimization &amp; Verified CC0</h3>
-          <p>Drop studio PNG, JPEG, WAV, or MP3 files up to <strong>8 MiB</strong> or fetch allowlisted CC0 Kenney/OpenGameArt packs. Tora keeps original masters, auto-optimizes delivery bytes under 700 KB, trims/slices sprites mechanically, and records SHA-256 receipts.</p>
+          <p>Drop studio PNG, JPEG, WAV, or MP3 files up to <strong>8 MB</strong>, GLB/glTF/OBJ models up to <strong>32 MiB</strong>, or search Kenney, Quaternius, and OpenGameArt for CC0 assets. Automatic downloads require an allowed origin and verified licensing. Tora prepares assets for delivery up to 700 KB, retains masters, and records SHA-256 receipts. External Quaternius downloads use manual workspace import.</p>
         </article>
         <article class="card feature-card">
           <span class="step-badge">04</span>
@@ -248,7 +247,7 @@ npx @tora-editor/tora doctor</code></pre>
           </div>
           <ul class="compare-list is-tora">
             <li>Structured, editable scene graph with undo/redo</li>
-            <li>Auto asset optimization (8 MiB → ≤ 700 KB) + lossless restore</li>
+            <li>2D/audio up to 8 MB + GLB/glTF/OBJ up to 32 MiB → optimized delivery ≤ 700 KB + lossless masters</li>
             <li>7 verified HTML &amp; ZIP ad-network exporters included free</li>
             <li>Automated 4-viewport mobile &amp; audio Creative QA</li>
             <li>Visual Studio UI with frame notes &amp; <code>.tora.json</code> handoff</li>

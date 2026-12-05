@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 464122,
-      "sha256": "05bb96bc9d18595054f0b462dc34a736cd4b67d94fec483d08b12e5ab90284af",
-      "sizeLabel": "464.1 KB",
+      "htmlBytes": 465785,
+      "sha256": "ab8e46d9e68246f966ef5b545a9166fd7e89a960f35e50f3066c6c07a70fd15a",
+      "sizeLabel": "465.8 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 630035,
-        "sha256": "d9a92a2482a8d515bb908f5fb3858faf97fca01a080c10be6fc37ed3b2dccd7e"
+        "htmlBytes": 632251,
+        "sha256": "4fc51dfe5c5a59b3b40aaa8ad56f10b11627d350c1a4e216c280756f500852cd"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -75,63 +75,63 @@
       "id": "traffic-tycoon",
       "title": "Traffic Tycoon",
       "path": "traffic-tycoon/index.html",
-      "htmlBytes": 480693,
-      "sha256": "c457b281e9a8a0a656c8a2e0010256cd019dbfd70ccf213d627aefaae1feb41a",
-      "sizeLabel": "480.7 KB",
+      "htmlBytes": 482340,
+      "sha256": "b2d993a480ce438ee6644ffde67c43e1ea6444c3adac92622ec83d584a9fdf08",
+      "sizeLabel": "482.3 KB",
       "browserCompanion": {
         "path": "traffic-tycoon/play.html",
-        "htmlBytes": 652137,
-        "sha256": "095121462db88e96696df46f3cb4e3117b2aa15e602529cf80ed8ee280a2d276"
+        "htmlBytes": 654333,
+        "sha256": "9d44be71c4b48450f31bbe9380d579fbf072a831e492d53e754e0c873ebe666d"
       },
       "editorUrl": "editor/?project=traffic-tycoon",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/traffic-tycoon.png",
-        "bytes": 172657,
-        "sha256": "8595e39d018904dfe3c553a6f7a8e2dd29002e67fd730517a643ad31777bc535"
+        "bytes": 172698,
+        "sha256": "f599d5b2571827a5ca66dc5836a32c32abd629b148c885f8aa120b1ff6a433c1"
       }
     },
     "mini-golf": {
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1173304,
-      "sha256": "b5b55e9eeda1f0a32387a158678efd5864dd7c46de44c779b47386a298a7b3d8",
-      "sizeLabel": "1.17 MB",
+      "htmlBytes": 1178448,
+      "sha256": "3bcc5433ce39b3eea51a109729638e39a3f98e72494f84405257fd2a0bab2564",
+      "sizeLabel": "1.18 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1575596,
-        "sha256": "d3d7b670682a178110bb62332bff25274c087af3512da37b638344f48774638a"
+        "htmlBytes": 1582452,
+        "sha256": "2fd82d03470b6a8775004aa9be04c61231298ab1672b7d3deb989a49717344a8"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 257634,
-        "sha256": "563fed576c46ccdbb0430d23c0b189b3c0ff07af8ccd3f89457a16dcb7cb7bf1"
+        "bytes": 231251,
+        "sha256": "b354147b440d408e1ed0880b50d19b3ed009eca04d67ceef9b814bf052012a00"
       }
     },
     "sky-blaster": {
       "id": "sky-blaster",
       "title": "Sky Blaster 3D",
       "path": "sky-blaster/index.html",
-      "htmlBytes": 1275067,
-      "sha256": "324f3eebea71f2641eec0bc52a726f9a52b45cb83f3abc12817c229d41acf5f9",
+      "htmlBytes": 1280135,
+      "sha256": "7476a7edd8afb62140fe2168e97f12d4bf121aa1f4aa305776d7b8c4e5207f51",
       "sizeLabel": "1.28 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1711302,
-        "sha256": "45f1e25de6fcdc7d829139487041048839744b4dd17f2f23bc47148586ff41c8"
+        "htmlBytes": 1718058,
+        "sha256": "2bd64b339335fdae548f060500e9bf6711c3f2899ce2e6828c55ae2ea6ab134e"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/sky-blaster.png",
-        "bytes": 158551,
-        "sha256": "ee7a0357e61a65cc3229e803d20232bf25391d46157cddaa6fe613935ce4fff5"
+        "bytes": 156726,
+        "sha256": "2eaca898010a9d02d7e8091159bf5c7d56d758108f64597ec60fa879cd3e6281"
       }
     }
   }
