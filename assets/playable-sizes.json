@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 465785,
-      "sha256": "ab8e46d9e68246f966ef5b545a9166fd7e89a960f35e50f3066c6c07a70fd15a",
-      "sizeLabel": "465.8 KB",
+      "htmlBytes": 466745,
+      "sha256": "b1bc8af5577b2c16c8c87b95680c493cd48d1c192967db9441154c3e8d55b6d1",
+      "sizeLabel": "466.7 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 632251,
-        "sha256": "4fc51dfe5c5a59b3b40aaa8ad56f10b11627d350c1a4e216c280756f500852cd"
+        "htmlBytes": 633531,
+        "sha256": "592e2964e5c31816abdbb616bbf77986eb0e3e0b32a484a21ffbcba6368dae85"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -71,67 +71,67 @@
         "sha256": "14f1318b69ea64479411495b98bd1ae2cfab2d5485c48daff1911176a80b6dca"
       }
     },
-    "traffic-tycoon": {
-      "id": "traffic-tycoon",
-      "title": "Traffic Tycoon",
-      "path": "traffic-tycoon/index.html",
-      "htmlBytes": 482340,
-      "sha256": "b2d993a480ce438ee6644ffde67c43e1ea6444c3adac92622ec83d584a9fdf08",
-      "sizeLabel": "482.3 KB",
-      "browserCompanion": {
-        "path": "traffic-tycoon/play.html",
-        "htmlBytes": 654333,
-        "sha256": "9d44be71c4b48450f31bbe9380d579fbf072a831e492d53e754e0c873ebe666d"
-      },
-      "editorUrl": "editor/?project=traffic-tycoon",
-      "defaultOrientation": "portrait",
-      "defaultScreenSize": "large",
-      "thumbnail": {
-        "path": "assets/traffic-tycoon.png",
-        "bytes": 172698,
-        "sha256": "f599d5b2571827a5ca66dc5836a32c32abd629b148c885f8aa120b1ff6a433c1"
-      }
-    },
     "mini-golf": {
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1178448,
-      "sha256": "3bcc5433ce39b3eea51a109729638e39a3f98e72494f84405257fd2a0bab2564",
-      "sizeLabel": "1.18 MB",
+      "htmlBytes": 1211870,
+      "sha256": "7d1cc7d5e58252713e277585583f753ed7ceac167c1f60240cca2d64c28f97bc",
+      "sizeLabel": "1.21 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1582452,
-        "sha256": "2fd82d03470b6a8775004aa9be04c61231298ab1672b7d3deb989a49717344a8"
+        "htmlBytes": 1627016,
+        "sha256": "46c2bbd58274c4d258f8fc5ed0d951197bbacc9b98a22209ebe4c7e684ecdc49"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 231251,
-        "sha256": "b354147b440d408e1ed0880b50d19b3ed009eca04d67ceef9b814bf052012a00"
+        "bytes": 231378,
+        "sha256": "9fb77012536e222571aea639e97a5c0e21b17e69bfba0aba90c5308e847660f7"
       }
     },
     "sky-blaster": {
       "id": "sky-blaster",
       "title": "Sky Blaster 3D",
       "path": "sky-blaster/index.html",
-      "htmlBytes": 1280135,
-      "sha256": "7476a7edd8afb62140fe2168e97f12d4bf121aa1f4aa305776d7b8c4e5207f51",
-      "sizeLabel": "1.28 MB",
+      "htmlBytes": 1313557,
+      "sha256": "842811a4c97d780c1201d927cbeff5c08a4e51f66336d281be27e7a318fcdacf",
+      "sizeLabel": "1.31 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1718058,
-        "sha256": "2bd64b339335fdae548f060500e9bf6711c3f2899ce2e6828c55ae2ea6ab134e"
+        "htmlBytes": 1762622,
+        "sha256": "2e28715d5dc9aba2795579327b8f6ffc3bbf263535665c10782c0c5f4b6a0daa"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/sky-blaster.png",
-        "bytes": 156726,
-        "sha256": "2eaca898010a9d02d7e8091159bf5c7d56d758108f64597ec60fa879cd3e6281"
+        "bytes": 157166,
+        "sha256": "7a66221a16e24267da7af39156cd63697339bde7919c7327bb5146216b10f35c"
+      }
+    },
+    "vector-vault": {
+      "id": "vector-vault",
+      "title": "Vector Vault 3D",
+      "path": "vector-vault/index.html",
+      "htmlBytes": 1178909,
+      "sha256": "6ddade4771395af8dcb2d206c2fa5e9db8cfa9cd9fe02768ba33f68f04241f95",
+      "sizeLabel": "1.18 MB",
+      "browserCompanion": {
+        "path": "vector-vault/play.html",
+        "htmlBytes": 1583095,
+        "sha256": "751e732f3a17d3907ac7a480511572f0a1b6d2097fec69e6d25f5675bb96338b"
+      },
+      "editorUrl": "editor/?project=vector-vault",
+      "defaultOrientation": "portrait",
+      "defaultScreenSize": "large",
+      "thumbnail": {
+        "path": "assets/vector-vault.png",
+        "bytes": 106522,
+        "sha256": "7a8d93afbade8ac39b990335eae16d4fb59aaf3d47632ac1652da1552927a512"
       }
     }
   }

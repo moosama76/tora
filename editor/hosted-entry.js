@@ -13,10 +13,10 @@ import {
   networkTargets,
   acceptsTargetBytes,
   references,
-} from './sandbox-core.js?v=initial-initial-initial-initial';
+} from './sandbox-core.js?v=initial-initial-initial-initial-initial';
 
 const base = new URL('./', import.meta.url);
-const manifest = await fetch(new URL('demos.json?v=initial-initial-initial-initial', base), {cache: 'no-store'}).then(r => {
+const manifest = await fetch(new URL('demos.json?v=initial-initial-initial-initial-initial', base), {cache: 'no-store'}).then(r => {
   if (!r.ok) throw Error('Could not load Tora demo catalog.');
   return r.json();
 });
@@ -357,10 +357,10 @@ if (query.get('view') !== 'new' && query.get('project') !== seed.id) {
 }
 
 if (query.get('view') === 'new') {
-  const {openLauncher} = await import('./project-launcher.js?v=initial-initial-initial-initial');
+  const {openLauncher} = await import('./project-launcher.js?v=initial-initial-initial-initial-initial');
   await openLauncher();
 } else {
-  const {openReview} = await import('./review-editor.js?v=initial-initial-initial-initial');
+  const {openReview} = await import('./review-editor.js?v=initial-initial-initial-initial-initial');
   await openReview(seed.id, currentMetadata());
 }
 
