@@ -1,6 +1,6 @@
 {
   "unit": "Decimal units: KB = 1,000 bytes; MB = 1,000,000 bytes",
-  "measurement": "Complete standalone Tora-authored Unity Ads playable HTML including all embedded CC0 art, 3D meshes, and compressed MP3 audio; browser companion separate.",
+  "measurement": "Complete single-file Tora-authored Unity Ads playable HTML with embedded assets. The browser companion is measured separately.",
   "license": "Apache-2.0",
   "repository": "https://github.com/moosama76/tora-engine",
   "funding": "https://github.com/sponsors/moosama76",
@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 466745,
-      "sha256": "b1bc8af5577b2c16c8c87b95680c493cd48d1c192967db9441154c3e8d55b6d1",
-      "sizeLabel": "466.7 KB",
+      "htmlBytes": 467566,
+      "sha256": "57046a47636e18307626200306a90d233685c6d6c4a55e25e64631e30487a66b",
+      "sizeLabel": "467.6 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 633531,
-        "sha256": "592e2964e5c31816abdbb616bbf77986eb0e3e0b32a484a21ffbcba6368dae85"
+        "htmlBytes": 634627,
+        "sha256": "8c9b88ec8b9377501b12957238ebefe788ffa0ec7e267d2c5421e4e3974b3683"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -75,63 +75,63 @@
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1211870,
-      "sha256": "7d1cc7d5e58252713e277585583f753ed7ceac167c1f60240cca2d64c28f97bc",
-      "sizeLabel": "1.21 MB",
+      "htmlBytes": 1230196,
+      "sha256": "5e750151a12f7dd829d0f623cdd711184d67ce0c6f0ba1be0636a3078f50c74e",
+      "sizeLabel": "1.23 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1627016,
-        "sha256": "46c2bbd58274c4d258f8fc5ed0d951197bbacc9b98a22209ebe4c7e684ecdc49"
+        "htmlBytes": 1651452,
+        "sha256": "e4d9eefa26d65c5ee45e0bc766c42851eb0d217527923de88e8f9a90bd15de81"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 231378,
-        "sha256": "9fb77012536e222571aea639e97a5c0e21b17e69bfba0aba90c5308e847660f7"
+        "bytes": 231251,
+        "sha256": "907f82083659b63569941ff2937105349d623016b589d6cf19baddde0750807f"
       }
     },
     "sky-blaster": {
       "id": "sky-blaster",
       "title": "Sky Blaster 3D",
       "path": "sky-blaster/index.html",
-      "htmlBytes": 1313557,
-      "sha256": "842811a4c97d780c1201d927cbeff5c08a4e51f66336d281be27e7a318fcdacf",
-      "sizeLabel": "1.31 MB",
+      "htmlBytes": 1331883,
+      "sha256": "f6bb642babea0126f2d1fff7dd140a08580aef7afeaaf364c1ebdb2e15b785b3",
+      "sizeLabel": "1.33 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1762622,
-        "sha256": "2e28715d5dc9aba2795579327b8f6ffc3bbf263535665c10782c0c5f4b6a0daa"
+        "htmlBytes": 1787054,
+        "sha256": "7eba7104a75170ca7668804223c3caf3dee4d06b32577ba4e3787224874f8c89"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/sky-blaster.png",
-        "bytes": 157166,
-        "sha256": "7a66221a16e24267da7af39156cd63697339bde7919c7327bb5146216b10f35c"
+        "bytes": 156845,
+        "sha256": "f31c170af41f47e35f438c17076a0b2fef0d3a36b536f37e5ac82165c21e2c47"
       }
     },
     "vector-vault": {
       "id": "vector-vault",
-      "title": "Vector Vault 3D",
+      "title": "Vector Vault",
       "path": "vector-vault/index.html",
-      "htmlBytes": 1178909,
-      "sha256": "6ddade4771395af8dcb2d206c2fa5e9db8cfa9cd9fe02768ba33f68f04241f95",
-      "sizeLabel": "1.18 MB",
+      "htmlBytes": 1868903,
+      "sha256": "64483501e636a9cd4dd4f2d0b6c8ff37437ada69cf3210f819bc2f5ca4a78561",
+      "sizeLabel": "1.87 MB",
       "browserCompanion": {
         "path": "vector-vault/play.html",
-        "htmlBytes": 1583095,
-        "sha256": "751e732f3a17d3907ac7a480511572f0a1b6d2097fec69e6d25f5675bb96338b"
+        "htmlBytes": 2503075,
+        "sha256": "2a2a98afad5b5ab58989316781aedc8a2aeebbf4a28aeb215ca070a27a933de3"
       },
       "editorUrl": "editor/?project=vector-vault",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/vector-vault.png",
-        "bytes": 106522,
-        "sha256": "7a8d93afbade8ac39b990335eae16d4fb59aaf3d47632ac1652da1552927a512"
+        "bytes": 331705,
+        "sha256": "6d4c3b28a8fe317d876dfd9fe7868039a4ba0660479f92514b3481beb35523a0"
       }
     }
   }
