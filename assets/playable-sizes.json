@@ -59,8 +59,8 @@
       "sizeLabel": "470.3 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 638425,
-        "sha256": "29c682a8d86b98808e56c43a28d3cb1e5e8aa44122254b43923097580524b878"
+        "htmlBytes": 638434,
+        "sha256": "c9193e6ed1a5894d9f0a9830c4cafc279b5d34d433ea0b265242986983b03107"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -80,16 +80,16 @@
       "sizeLabel": "1.07 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1434162,
-        "sha256": "ca418e38ac64644bc43e2106a149c530aba0d7dee7b621c9c1f2776b169b0fef"
+        "htmlBytes": 1434171,
+        "sha256": "d4235c5ef5060a74d14552c619bde672704b20d6c0fb69b0a630c32aaac485bb"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 231422,
-        "sha256": "2cee2f57cf35ac76c2a322301249c0f10fcd1ebcf33a7ffd95ce8ee069e8db5d"
+        "bytes": 231378,
+        "sha256": "9fb77012536e222571aea639e97a5c0e21b17e69bfba0aba90c5308e847660f7"
       }
     },
     "sky-blaster": {
@@ -101,8 +101,8 @@
       "sizeLabel": "1.17 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1569768,
-        "sha256": "504305dee6d2dafcd4407a2b1e0103db4932a9c36561487e985e52dc20cce4cd"
+        "htmlBytes": 1569777,
+        "sha256": "9edd5666dea6a0ac32cd2e548c3a32343cc77588707ae9f1979c1138704aa80e"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
@@ -122,8 +122,8 @@
       "sizeLabel": "1.71 MB",
       "browserCompanion": {
         "path": "vector-vault/play.html",
-        "htmlBytes": 2285785,
-        "sha256": "0c35379907a400832762efe54fdae87e88d618f64df52c4a0dea1f7ec643af46"
+        "htmlBytes": 2285794,
+        "sha256": "609c2d93ad97f7ce130fb83c7361d9a42a5039db780719b0c7a3d914a38566f1"
       },
       "editorUrl": "editor/?project=vector-vault",
       "defaultOrientation": "portrait",

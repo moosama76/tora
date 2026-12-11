@@ -4,7 +4,7 @@ Public product website, interactive showcase demos, and hosted browser editor fo
 
 ## Website contents
 
-- **Product Homepage (`index.html`, `style.css`, `script.js`):** Blueprint-styled developer landing page matching Tora Studio UI, with interactive MCP quickstart tabs (Visual Studio, Gemini, Codex, Claude, Cursor, OpenCode), live playable cards, Tora vs. Direct LLM comparison, 7 free ad-network export cards, and GitHub Sponsors tiers.
+- **Product Homepage (`index.html`, `style.css`, `script.js`):** Blueprint-styled developer landing page matching Tora Studio UI, with interactive MCP quickstart tabs (Visual Studio, Gemini, Codex, Claude), live playable cards, Tora vs. Direct LLM comparison, 7 free ad-network export cards, and GitHub Sponsors tiers.
 - **4 Live Showcase Playables:**
   - **Tiny Harvest** (`tiny-harvest/play.html`, 470.3 KB Unity Ads HTML) — 2D match-3 playable
   - **Sky Blaster 3D** (`sky-blaster/play.html`, 1.17 MB Unity Ads HTML) — 3D WebGL2 FPS playable
