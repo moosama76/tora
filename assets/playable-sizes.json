@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 467566,
-      "sha256": "57046a47636e18307626200306a90d233685c6d6c4a55e25e64631e30487a66b",
-      "sizeLabel": "467.6 KB",
+      "htmlBytes": 470275,
+      "sha256": "018507f0e539dd961de551e510a7bf0188d1a68b920309b0a6e5063e39b423fb",
+      "sizeLabel": "470.3 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 634627,
-        "sha256": "8c9b88ec8b9377501b12957238ebefe788ffa0ec7e267d2c5421e4e3974b3683"
+        "htmlBytes": 638425,
+        "sha256": "29c682a8d86b98808e56c43a28d3cb1e5e8aa44122254b43923097580524b878"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -75,55 +75,55 @@
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1230196,
-      "sha256": "5e750151a12f7dd829d0f623cdd711184d67ce0c6f0ba1be0636a3078f50c74e",
-      "sizeLabel": "1.23 MB",
+      "htmlBytes": 1067090,
+      "sha256": "2604b2ea82925c6f93ed240d2c970a4e4d516340520312c902db336c39275e5a",
+      "sizeLabel": "1.07 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1651452,
-        "sha256": "e4d9eefa26d65c5ee45e0bc766c42851eb0d217527923de88e8f9a90bd15de81"
+        "htmlBytes": 1434162,
+        "sha256": "ca418e38ac64644bc43e2106a149c530aba0d7dee7b621c9c1f2776b169b0fef"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/mini-golf.png",
-        "bytes": 231251,
-        "sha256": "907f82083659b63569941ff2937105349d623016b589d6cf19baddde0750807f"
+        "bytes": 231422,
+        "sha256": "2cee2f57cf35ac76c2a322301249c0f10fcd1ebcf33a7ffd95ce8ee069e8db5d"
       }
     },
     "sky-blaster": {
       "id": "sky-blaster",
       "title": "Sky Blaster 3D",
       "path": "sky-blaster/index.html",
-      "htmlBytes": 1331883,
-      "sha256": "f6bb642babea0126f2d1fff7dd140a08580aef7afeaaf364c1ebdb2e15b785b3",
-      "sizeLabel": "1.33 MB",
+      "htmlBytes": 1168777,
+      "sha256": "b6139e088a3a135ac334a4fc1a3910050591b95dc04b7fe4d8582666866bdc54",
+      "sizeLabel": "1.17 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1787054,
-        "sha256": "7eba7104a75170ca7668804223c3caf3dee4d06b32577ba4e3787224874f8c89"
+        "htmlBytes": 1569768,
+        "sha256": "504305dee6d2dafcd4407a2b1e0103db4932a9c36561487e985e52dc20cce4cd"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
       "defaultScreenSize": "large",
       "thumbnail": {
         "path": "assets/sky-blaster.png",
-        "bytes": 156845,
-        "sha256": "f31c170af41f47e35f438c17076a0b2fef0d3a36b536f37e5ac82165c21e2c47"
+        "bytes": 157109,
+        "sha256": "f2b6116e284beeca2b9ddb0e51a9138dc656510cd2d8f0143864b452c0cb457b"
       }
     },
     "vector-vault": {
       "id": "vector-vault",
       "title": "Vector Vault",
       "path": "vector-vault/index.html",
-      "htmlBytes": 1868903,
-      "sha256": "64483501e636a9cd4dd4f2d0b6c8ff37437ada69cf3210f819bc2f5ca4a78561",
-      "sizeLabel": "1.87 MB",
+      "htmlBytes": 1705797,
+      "sha256": "ec6b93a816948a8a5d87f1d03297414712473e72df5f50e971bde4423a0e7422",
+      "sizeLabel": "1.71 MB",
       "browserCompanion": {
         "path": "vector-vault/play.html",
-        "htmlBytes": 2503075,
-        "sha256": "2a2a98afad5b5ab58989316781aedc8a2aeebbf4a28aeb215ca070a27a933de3"
+        "htmlBytes": 2285785,
+        "sha256": "0c35379907a400832762efe54fdae87e88d618f64df52c4a0dea1f7ec643af46"
       },
       "editorUrl": "editor/?project=vector-vault",
       "defaultOrientation": "portrait",

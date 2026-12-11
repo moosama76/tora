@@ -189,16 +189,17 @@ function estimateHostedBudget(targetId, variantId) {
     if (found) proj = materializeVariant(proj, found);
   }
   const used = new Set(references([proj.components, proj.gameplay, proj.events, proj.eventBindings]));
-  let images2dBytes = 0, models3dBytes = 0, audioBytes = 0;
+  let images2dBytes = 0, models3dBytes = 0, audioBytes = 0, fontsBytes = 0;
   const perAsset = (proj.assets ?? []).map(asset => {
     const b = Number(asset.bytes ?? 0);
     if (asset.mime?.startsWith('image/')) images2dBytes += b;
     else if (asset.mime?.startsWith('audio/')) audioBytes += b;
+    else if (asset.mime?.startsWith('font/')) fontsBytes += b;
     else models3dBytes += b;
     return {id: asset.id, rawBytes: b, bytes: b, unused: !used.has(asset.id)};
   });
   const baseOverhead = proj.components.some(c => c.contract === 'native.stage3d.v1') ? 480000 : 120000;
-  const totalBytes = Math.round((images2dBytes + models3dBytes + audioBytes) * 1.34 + baseOverhead);
+  const totalBytes = Math.round((images2dBytes + models3dBytes + audioBytes + fontsBytes) * 1.34 + baseOverhead);
   const status = !acceptsTargetBytes(target, totalBytes) ? 'over' : target.maxBytes !== null && totalBytes >= target.maxBytes * 0.95 ? 'tight' : 'ok';
   return {
     target: target.id,
@@ -210,6 +211,7 @@ function estimateHostedBudget(targetId, variantId) {
     images2dBytes,
     models3dBytes,
     audioBytes,
+    fontsBytes,
     unusedAssetCount: perAsset.filter(a => a.unused).length,
     topAssets: [...perAsset].sort((a, b) => b.rawBytes - a.rawBytes).slice(0, 3),
   };
