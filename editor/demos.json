@@ -61,6 +61,17 @@
       "revisionId": "initial",
       "installed": true,
       "seedFile": "seeds/vector-vault.json"
+    },
+    {
+      "id": "cannon-keep-signal",
+      "name": "Cannon Keep · Signal Fort",
+      "genre": "3D pirate defense",
+      "tagline": "Fire on the warning pennant, defend the keep through two waves, and stop the flagship’s broadside.",
+      "defaultOrientation": "portrait",
+      "previewBackground": "#39b9eb",
+      "revisionId": "initial",
+      "installed": true,
+      "seedFile": "seeds/cannon-keep-signal.json"
     }
   ]
 }

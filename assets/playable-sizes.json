@@ -54,13 +54,13 @@
       "id": "tiny-harvest",
       "title": "Tiny Harvest",
       "path": "tiny-harvest/index.html",
-      "htmlBytes": 470275,
-      "sha256": "018507f0e539dd961de551e510a7bf0188d1a68b920309b0a6e5063e39b423fb",
-      "sizeLabel": "470.3 KB",
+      "htmlBytes": 476631,
+      "sha256": "174491cc4135aa90ecba9c7bc66c475b78fe856cc2cd503dcc9a0ad0c28d2afc",
+      "sizeLabel": "476.6 KB",
       "browserCompanion": {
         "path": "tiny-harvest/play.html",
-        "htmlBytes": 638432,
-        "sha256": "864f168da31a6ea6cbf0a78930595f00dd707b4ff84736bff8a654ce4babdee0"
+        "htmlBytes": 646904,
+        "sha256": "3dd798fbc2f931f4d43d6eb7e80b004050c40816a065926158386c26c0d5ce32"
       },
       "editorUrl": "editor/?project=tiny-harvest",
       "defaultOrientation": "portrait",
@@ -75,13 +75,13 @@
       "id": "mini-golf",
       "title": "Mini Golf",
       "path": "mini-golf/index.html",
-      "htmlBytes": 1067090,
-      "sha256": "2604b2ea82925c6f93ed240d2c970a4e4d516340520312c902db336c39275e5a",
-      "sizeLabel": "1.07 MB",
+      "htmlBytes": 1048230,
+      "sha256": "d3be90e1cf22168e52530850f5d35c9dd928ee758c1f3ab8122082984aaa41f8",
+      "sizeLabel": "1.05 MB",
       "browserCompanion": {
         "path": "mini-golf/play.html",
-        "htmlBytes": 1434169,
-        "sha256": "0cdfc568278a5c598aa2ee2eb1fa472df7a75fa2276647e4a005a9fcb5e60d6a"
+        "htmlBytes": 1409021,
+        "sha256": "9047533973cb67f1c06c50626ab7186ea13a8cef8d062c5cfa937a80a8b1537a"
       },
       "editorUrl": "editor/?project=mini-golf",
       "defaultOrientation": "portrait",
@@ -96,13 +96,13 @@
       "id": "sky-blaster",
       "title": "Sky Blaster 3D",
       "path": "sky-blaster/index.html",
-      "htmlBytes": 1168777,
-      "sha256": "b6139e088a3a135ac334a4fc1a3910050591b95dc04b7fe4d8582666866bdc54",
-      "sizeLabel": "1.17 MB",
+      "htmlBytes": 1149917,
+      "sha256": "1694bc9c955d22072dd8550eedb34e36ea21d1dbf7d8808fb68246956f523875",
+      "sizeLabel": "1.15 MB",
       "browserCompanion": {
         "path": "sky-blaster/play.html",
-        "htmlBytes": 1569775,
-        "sha256": "fa7235b524f3239371b902daaa62b35c2d63698beec3214a4bf6bca43e2ef27a"
+        "htmlBytes": 1544627,
+        "sha256": "7f2f933bd94582c15d447870e2df2cf097b461bfd1f6ede1f76bdbabe45ca816"
       },
       "editorUrl": "editor/?project=sky-blaster",
       "defaultOrientation": "portrait",
@@ -117,13 +117,13 @@
       "id": "vector-vault",
       "title": "Vector Vault",
       "path": "vector-vault/index.html",
-      "htmlBytes": 1705797,
-      "sha256": "ec6b93a816948a8a5d87f1d03297414712473e72df5f50e971bde4423a0e7422",
-      "sizeLabel": "1.71 MB",
+      "htmlBytes": 1686937,
+      "sha256": "7a5bc9bd9d81b3b74b6ed4f59dd59dc0a8ff8b2ad1392f514e801dde0d5dcc97",
+      "sizeLabel": "1.69 MB",
       "browserCompanion": {
         "path": "vector-vault/play.html",
-        "htmlBytes": 2285792,
-        "sha256": "6faa5004e6d86e090fd6bade0b7fde3b7c4c19e82b666e271de0845abc78b3a8"
+        "htmlBytes": 2260648,
+        "sha256": "741146f1546037e858d697ffdd93d238c4a5742f82d7b9924a9a256f2afecf99"
       },
       "editorUrl": "editor/?project=vector-vault",
       "defaultOrientation": "portrait",
@@ -132,6 +132,27 @@
         "path": "assets/vector-vault.png",
         "bytes": 331705,
         "sha256": "6d4c3b28a8fe317d876dfd9fe7868039a4ba0660479f92514b3481beb35523a0"
+      }
+    },
+    "cannon-keep-signal": {
+      "id": "cannon-keep-signal",
+      "title": "Cannon Keep · Signal Fort",
+      "path": "cannon-keep-signal/index.html",
+      "htmlBytes": 2527150,
+      "sha256": "2be1ec88ce9205e444af97c391525247c8732cb47b82a11c3a3aaad263b80fcc",
+      "sizeLabel": "2.53 MB",
+      "browserCompanion": {
+        "path": "cannon-keep-signal/play.html",
+        "htmlBytes": 3380994,
+        "sha256": "cc1a10958b39fbf25f03bcba4a7cc70afe1107910f62be990619c95cadc9c8a0"
+      },
+      "editorUrl": "editor/?project=cannon-keep-signal",
+      "defaultOrientation": "portrait",
+      "defaultScreenSize": "large",
+      "thumbnail": {
+        "path": "assets/cannon-keep-signal.png",
+        "bytes": 363231,
+        "sha256": "3cb8bf0cbb82da93dcd0afe3e0bd49f2702bc4d29d7bd2d32fd18b9c3c2f9e18"
       }
     }
   }
